@@ -10,14 +10,14 @@ import pandas as pd
 from langchain_classic.chains import LLMChain
 from langchain_openai import OpenAIEmbeddings
 from langchain_community.embeddings import CohereEmbeddings, HuggingFaceEmbeddings
-from langchain.prompts import PromptTemplate
+from langchain_classic.prompts import PromptTemplate
 from langchain_core.messages import HumanMessage
-from langchain.retrievers import MultiVectorRetriever
-from langchain.retrievers.document_compressors import LLMChainExtractor
-from langchain.schema import Document
-from langchain.schema.runnable import RunnablePassthrough
-from langchain.storage import InMemoryStore
-from langchain.text_splitter import RecursiveCharacterTextSplitter
+from langchain_classic.retrievers import MultiVectorRetriever
+from langchain_classic.retrievers.document_compressors import LLMChainExtractor
+from langchain_classic.schema import Document
+from langchain_classic.schema.runnable import RunnablePassthrough
+from langchain_classic.storage import InMemoryStore
+from langchain_classic.text_splitter import RecursiveCharacterTextSplitter
 from langchain_community.vectorstores import FAISS, Milvus
 from langchain_core.vectorstores import VectorStore
 from langchain_community.document_loaders import PyPDFLoader
