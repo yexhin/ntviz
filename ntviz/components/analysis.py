@@ -7,7 +7,7 @@ import json
 
 import numpy as np
 import pandas as pd
-from langchain.chains import LLMChain
+from langchain_classic.chains import LLMChain
 from langchain_openai import OpenAIEmbeddings
 from langchain_community.embeddings import CohereEmbeddings, HuggingFaceEmbeddings
 from langchain.prompts import PromptTemplate
