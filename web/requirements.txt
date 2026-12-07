@@ -12,6 +12,7 @@ langchain_core
 langchain_google_genai
 langchain_openai
 langchain_community
+langchain-milvus
 git+https://github.com/tramphan748/llmx-gemini.git
 plotly
 faiss-cpu
