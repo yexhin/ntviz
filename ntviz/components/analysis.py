@@ -18,7 +18,8 @@ from langchain_classic.schema import Document
 from langchain_classic.schema.runnable import RunnablePassthrough
 from langchain_classic.storage import InMemoryStore
 from langchain_classic.text_splitter import RecursiveCharacterTextSplitter
-from langchain_community.vectorstores import FAISS, Milvus
+from langchain_community.vectorstores import FAISS
+from langchain_milvus import Milvus
 from langchain_core.vectorstores import VectorStore
 from langchain_community.document_loaders import PyPDFLoader
 from langchain_core.output_parsers import StrOutputParser
